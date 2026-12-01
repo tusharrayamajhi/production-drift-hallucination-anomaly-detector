@@ -1,6 +1,7 @@
 # Production Drift & Hallucination Anomaly Detector
 
 > Role: AI Evaluation, Infrastructure & Reliability Engineer · Project 7
+> Build order: 38 of 40 · Status: not started
 
 ## Goal
 Stream live production traces from LangSmith to flag sudden spikes in fallback tool calls, token inflation, or low faithfulness scores before users report issues.
